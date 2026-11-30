@@ -1,7 +1,7 @@
 kind: API
 apiVersion: api.ibm.com/v1
 metadata:
-  name: api001
+  name: api0010
   version: '1.0'
   namespace: gc01
   tags: []
