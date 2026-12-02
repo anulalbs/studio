@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "99cd648d-2d68-438b-9168-dce742402356:0",
+      "projectId": "WNVZVuo2",
+      "filePath": "t01-copy/cors-echo-api.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796203513233,
+      "schemaVersion": 1,
+      "kind": "CORS",
+      "name": "cors-echo-api-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "07316f718cb90ef8"
+    },
+    {
+      "id": "a9712e28-69c6-4112-86c4-c9d272261107:0",
+      "projectId": "WNVZVuo2",
+      "filePath": "t01-copy/assembly-echo-api.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796203512160,
+      "schemaVersion": 1,
+      "kind": "DataPowerAssembly",
+      "name": "assembly-echo-api-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "af795700021e0890"
+    },
+    {
+      "id": "c5fd7852-30e4-46c2-97ef-d3317f294e7e:0",
+      "projectId": "WNVZVuo2",
+      "filePath": "t01-copy/echo-api.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796203514292,
+      "schemaVersion": 1,
+      "kind": "API",
+      "name": "echo-api-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "4724f92c72fa3adb"
+    },
+    {
+      "id": "e9b88342-4bd9-4277-88a3-326329f59fa7:0",
+      "projectId": "WNVZVuo2",
+      "filePath": "t01-copy/echo-api-spec.yml",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796203513792,
+      "schemaVersion": 1
+    }
+  ],
+  "edges": [
+    {
+      "id": "8028a8f6-768a-4e2d-a7e9-cca657906c0d",
+      "projectId": "WNVZVuo2",
+      "sourceNodeId": "c5fd7852-30e4-46c2-97ef-d3317f294e7e:0",
+      "targetNodeId": "99cd648d-2d68-438b-9168-dce742402356:0",
+      "targetRefType": "same-project",
+      "targetRefString": "t01:cors-echo-api-1:1.1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796203514294,
+      "lastValidated": 1796203514294
+    },
+    {
+      "id": "8298636a-61b2-4aef-91ff-51a40ca616e2",
+      "projectId": "WNVZVuo2",
+      "sourceNodeId": "c5fd7852-30e4-46c2-97ef-d3317f294e7e:0",
+      "targetNodeId": "a9712e28-69c6-4112-86c4-c9d272261107:0",
+      "targetRefType": "same-project",
+      "targetRefString": "t01:assembly-echo-api-1:1.1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796203514294,
+      "lastValidated": 1796203514294
+    },
+    {
+      "id": "c66d9ef2-efe1-49d0-ac24-e1891b2866a7",
+      "projectId": "WNVZVuo2",
+      "sourceNodeId": "c5fd7852-30e4-46c2-97ef-d3317f294e7e:0",
+      "targetNodeId": "e9b88342-4bd9-4277-88a3-326329f59fa7:0",
+      "targetRefType": "same-project",
+      "targetRefString": "./echo-api-spec.yml",
+      "targetRefKind": "support",
+      "isValid": true,
+      "createdAt": 1796203514294,
+      "lastValidated": 1796203514294
+    }
+  ]
+}
