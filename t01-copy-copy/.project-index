@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "ab14d8f7-0764-419c-b9a1-51c918c05ab4:0",
+      "projectId": "adWmIbWZ",
+      "filePath": "t01-copy-copy/assembly-echo-api.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796208297420,
+      "schemaVersion": 1,
+      "kind": "DataPowerAssembly",
+      "name": "assembly-echo-api-1-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "ede605dea678b280"
+    },
+    {
+      "id": "af9cd8db-c7f8-47f3-9c9f-6702dc1d2fcc:0",
+      "projectId": "adWmIbWZ",
+      "filePath": "t01-copy-copy/echo-api-spec.yml",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1796208299064,
+      "schemaVersion": 1
+    },
+    {
+      "id": "cb5e4134-cca4-4699-b413-2631f9f6a9aa:0",
+      "projectId": "adWmIbWZ",
+      "filePath": "t01-copy-copy/cors-echo-api.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796208298528,
+      "schemaVersion": 1,
+      "kind": "CORS",
+      "name": "cors-echo-api-1-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "e9c62c507cf064d0"
+    },
+    {
+      "id": "dfa14b72-0d84-4303-9f24-02e2eecc226f:0",
+      "projectId": "adWmIbWZ",
+      "filePath": "t01-copy-copy/echo-api.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1796208299574,
+      "schemaVersion": 1,
+      "kind": "API",
+      "name": "echo-api-1-1",
+      "namespace": "t01",
+      "version": "1.1.0",
+      "contentHash": "ba904e1f88eee9e1"
+    }
+  ],
+  "edges": [
+    {
+      "id": "18797311-5eb5-45d0-a1f2-3c9c809ad0b4",
+      "projectId": "adWmIbWZ",
+      "sourceNodeId": "dfa14b72-0d84-4303-9f24-02e2eecc226f:0",
+      "targetNodeId": "ab14d8f7-0764-419c-b9a1-51c918c05ab4:0",
+      "targetRefType": "same-project",
+      "targetRefString": "t01:assembly-echo-api-1-1:1.1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796208299575,
+      "lastValidated": 1796208299575
+    },
+    {
+      "id": "c234dd80-3bf9-4b2c-bfbc-8b7c7b9f48f3",
+      "projectId": "adWmIbWZ",
+      "sourceNodeId": "dfa14b72-0d84-4303-9f24-02e2eecc226f:0",
+      "targetNodeId": "af9cd8db-c7f8-47f3-9c9f-6702dc1d2fcc:0",
+      "targetRefType": "same-project",
+      "targetRefString": "./echo-api-spec.yml",
+      "targetRefKind": "support",
+      "isValid": true,
+      "createdAt": 1796208299575,
+      "lastValidated": 1796208299575
+    },
+    {
+      "id": "c3e2aac3-2040-4e02-9e1d-1b3a7ebb5bb2",
+      "projectId": "adWmIbWZ",
+      "sourceNodeId": "dfa14b72-0d84-4303-9f24-02e2eecc226f:0",
+      "targetNodeId": "cb5e4134-cca4-4699-b413-2631f9f6a9aa:0",
+      "targetRefType": "same-project",
+      "targetRefString": "t01:cors-echo-api-1-1:1.1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1796208299575,
+      "lastValidated": 1796208299575
+    }
+  ]
+}
